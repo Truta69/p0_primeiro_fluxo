@@ -30,3 +30,10 @@ cp .env.example .env
 depois precisa colocar sua chave e a url da api no .env
 5)executar
 python leitor.py
+6)para executar testes locais
+python -m unittest -v
+
+Limitações
+1)A execução so ocorre pelo terminal, sem interface gráfica.
+2)Depende de internet e do serviço de conexão com a LLM.
+3)A execução so testa um texto de cada vez.
