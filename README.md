@@ -1,9 +1,32 @@
+Verificador de texto com possibilidades de ser fake news.
 Este aplicativo, feito em Python, recebe um texto pelo terminal e verifica indícios de que possa se tratar de um texto fake.
 
+Tecnologias:
+Python 3.14
+Bibliotecas:
+requests: para comunicação http com a ferramenta de ia.
+python-dotenv: que cuida das variaveis do arquivo .env.
+unittest e logging: para testar e registro de log(nativas do python).
+
 Estrutura do projeto:
-leitor.py: Arquivo principal do projeto que interage com o usuário. Primeiro, recebe o texto para ser verificado e, depois, retorna uma análise indicando se esse texto apresenta sinais de fake ou não. Também faz a validação do texto e da resposta.
-cliente_llm.py: Aqui é onde ocorre a comunicação efetiva com a API e onde ocorrem os tratamentos de erros.
-O requirements.txt é o lugar onde as bibliotecas do projeto ficam. O .env.example é o arquivo com as configurações necessárias para o projeto.
+leitor.py: 
+Arquivo principal do projeto que interage com o usuário. Primeiro, recebe o texto para ser verificado e, depois, retorna uma análise indicando se esse texto apresenta sinais de fake ou não. Também faz a validação do texto e da resposta.
+cliente_llm.py: Aqui é onde ocorre a comunicação efetiva com a API e onde ocorrem os tratamentos de erros e registros de logs.
+test_cliente_llm.py: Arquivo de testes para dar segurança sem chamar a API.
+O requirements.txt é o lugar onde as bibliotecas do projeto ficam. O .env.example é o arquivo como modelo do que precisa, as chaves e a url.Ou seja é so para comunicar os nomes dos parametros necessários, mas os valores reais ficam no arquivo .env, onde cada um deve colocar oa valores reais para executar o app.
+execucao.log: arquivo gerado pelo propio codigo python(loggin) durante a execucao para regitrar as etapas da execução, sem salvar nenhuma informação sensível.
 
 Para executar:
-Faça o clone do repositório do GitHub, [https://github.com/Truta69/p0_primeiro_fluxo](https://github.com/Truta69/p0_primeiro_fluxo). Depois, na pasta salva (atenção para abrir na mesma pasta), abra-a pelo Git Bash (ou terminal do VS Code) e configure o ambiente virtual para a execução do app com "python -m venv venv" e "source venv/Scripts/activate". Por fim, instale os pacotes (pip install -r requirements.txt), crie o .env baseado no .env.example, coloque sua chave de acesso à LLM e a URL da API e, depois, rode no terminal (VS Code) python leitor.py.
+Faça o clone do repositório do GitHub, [https://github.com/Truta69/p0_primeiro_fluxo](https://github.com/Truta69/p0_primeiro_fluxo). Depois, na pasta salva (atenção para abrir na mesma pasta), abra-a pelo Git Bash (ou terminal do VS Code), ou ainda tem cmd(windows).
+1)criar ambiente virtual
+python -m venv venv
+source venv/Scripts/activate
+2)python -m venv venv
+.\venv\Scripts\Activate.ps1
+3)instalar bibliotecas
+pip install -r requirements.txt
+4)criar arquivo .env
+cp .env.example .env
+depois precisa colocar sua chave e a url da api no .env
+5)executar
+python leitor.py
