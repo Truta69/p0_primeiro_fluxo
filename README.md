@@ -1,6 +1,11 @@
 Verificador de texto com possibilidades de ser fake news.
 Este aplicativo, feito em Python, recebe um texto pelo terminal e verifica indícios de que possa se tratar de um texto fake.
 
+Problema, público-alvo e justificativa:
+Como avaliar se um texto ou uma informação pode ser confiável nos dias de hoje, dado que a quantidade de informação é muito grande?
+O público-alvo são todos que se preocupam com as informações e textos que leem e que depois podem compartilhar essas notícias.
+A ferramenta de IA pode fazer essa análise de forma rápida, mas cabe ao usuário julgar criticamente a informação recebida.
+
 Tecnologias:
 Python 3.14
 Bibliotecas:
@@ -37,3 +42,18 @@ Limitações
 1)A execução so ocorre pelo terminal, sem interface gráfica.
 2)Depende de internet e do serviço de conexão com a LLM.
 3)A execução so testa um texto de cada vez.
+
+Ex de entrada e resposta da LLM:
+(venv) PS C:\Users\Marcos\Documents\p0_primeiro_fluxo> python leitor.py
+Digite o texto para verificação:
+Hoje é seu dia de sorte. Clique aqui para ganhar na loteria.
+
+--- Análise da IA ---
+Classificação: Golpe ou Fake News
+Nível de Risco: 10/10
+Sinais de Alerta:
+  - Promessas fáceis e irreais de ganho financeiro
+  - Uso de frases chamativas e genéricas ('dia de sorte')
+  - Incentivo a clicar em links desconhecidos
+Explicação: A mensagem utiliza uma promessa clássica de golpe para atrair vítimas a clicar em links maliciosos, fingindo um falso prêmio de loteria.
+(venv) PS C:\Users\Marcos\Documents\p0_primeiro_fluxo>  

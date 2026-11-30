@@ -13,10 +13,10 @@ Decisões principais
 Separar o projeto em dois arquivos, leitor.py e cliente_llm.py. No primeiro ocorre a interface com o usuário e no segundo, a execução principal do app.
 
 Testes
-Três casos de teste que validam a URL e a chave de acesso.
+Três casos de testes que validam a URL e a chave de acesso.
 
 Falhas e dificuldades
-Muitos problemas com o código, pois a linguagem Python é uma novidade para mim.
+Muitos problemas com o código, pois a linguagem Python é uma novidade que não domino.
 
 Limitações
 Apenas faz verificações de um texto por vez e depende de acesso ao LLM.
