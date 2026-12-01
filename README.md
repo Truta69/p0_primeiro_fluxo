@@ -2,7 +2,7 @@ Verificador de texto com possibilidades de ser fake news.
 Este aplicativo, feito em Python, recebe um texto pelo terminal e verifica indícios de que possa se tratar de um texto fake.
 
 Video demonstração:
-https://studio.youtube.com/video/pbq64BX8u2U/edit
+https://youtu.be/pbq64BX8u2U
 
 Problema, público-alvo e justificativa:
 Como avaliar se um texto ou uma informação pode ser confiável nos dias de hoje, dado que a quantidade de informação é muito grande?
