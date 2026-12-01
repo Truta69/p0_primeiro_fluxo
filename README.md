@@ -1,6 +1,9 @@
 Verificador de texto com possibilidades de ser fake news.
 Este aplicativo, feito em Python, recebe um texto pelo terminal e verifica indícios de que possa se tratar de um texto fake.
 
+Video demonstração:
+https://studio.youtube.com/video/pbq64BX8u2U/edit
+
 Problema, público-alvo e justificativa:
 Como avaliar se um texto ou uma informação pode ser confiável nos dias de hoje, dado que a quantidade de informação é muito grande?
 O público-alvo são todos que se preocupam com as informações e textos que leem e que depois podem compartilhar essas notícias.
@@ -19,11 +22,11 @@ leitor.py:
 Arquivo principal do projeto que interage com o usuário. Primeiro, recebe o texto para ser verificado e, depois, retorna uma análise indicando se esse texto apresenta sinais de fake ou não. Também faz a validação do texto e da resposta.
 cliente_llm.py: Aqui é onde ocorre a comunicação efetiva com a API e onde ocorrem os tratamentos de erros e registros de logs.
 test_cliente_llm.py: Arquivo de testes para dar segurança sem chamar a API.
-O requirements.txt é o lugar onde as bibliotecas do projeto ficam. O .env.example é o arquivo como modelo do que precisa, as chaves e a url.Ou seja é so para comunicar os nomes dos parametros necessários, mas os valores reais ficam no arquivo .env, onde cada um deve colocar oa valores reais para executar o app.
+O requirements.txt é o lugar onde as bibliotecas do projeto ficam. O .env.example é o arquivo como modelo do que precisa, as chaves e a url.Ou seja é so para comunicar os nomes dos parametros necessários, mas os valores reais ficam no arquivo .env, onde cada um deve colocar os valores reais para executar o app.
 execucao.log: arquivo gerado pelo propio codigo python(loggin) durante a execucao para regitrar as etapas da execução, sem salvar nenhuma informação sensível.
 
-Para executar:
-Faça o clone do repositório do GitHub, [https://github.com/Truta69/p0_primeiro_fluxo](https://github.com/Truta69/p0_primeiro_fluxo). Depois, na pasta salva (atenção para abrir na mesma pasta), abra-a pelo Git Bash (ou terminal do VS Code), ou ainda tem cmd(windows).
+Como executar:
+Faça o clone do repositório do GitHub, [https://github.com/Truta69/p0_primeiro_fluxo](https://github.com/Truta69/p0_primeiro_fluxo). Depois, na pasta salva (atenção para abrir na mesma pasta), abra-a pelo Git Bash (ou terminal do VS Code), ou ainda pelo cmd(windows).
 1)criar ambiente virtual
 python -m venv venv
 source venv/Scripts/activate
@@ -44,7 +47,7 @@ Limitações
 2)Depende de internet e do serviço de conexão com a LLM.
 3)A execução so testa um texto de cada vez.
 
-Ex de entrada e resposta da LLM:
+Exemplo de texto de entrada e resposta da LLM:
 (venv) PS C:\Users\Marcos\Documents\p0_primeiro_fluxo> python leitor.py
 Digite o texto para verificação:
 Hoje é seu dia de sorte. Clique aqui para ganhar na loteria.
