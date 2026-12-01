@@ -8,6 +8,7 @@ A ferramenta de IA pode fazer essa análise de forma rápida, mas cabe ao usuár
 
 Tecnologias:
 Python 3.14
+Gemini-3.5-flash-lite
 Bibliotecas:
 requests: para comunicação http com a ferramenta de ia.
 python-dotenv: que cuida das variaveis do arquivo .env.
